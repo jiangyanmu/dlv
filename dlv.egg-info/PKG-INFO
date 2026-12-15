@@ -1,6 +1,0 @@
-Metadata-Version: 2.4
-Name: dlv
-Version: 0.1.0
-Summary: yt-dlp with fixes for Bilibili and Xiaohongshu
-Requires-Python: >=3.10
-Requires-Dist: yt-dlp[default]
